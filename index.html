@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kritika Raghuvanshi | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Kritika Raghuvanshi, an aspiring Software Developer specializing in AI tools and real-world applications.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-gradient"></div>
+    <div class="floating-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#hero" class="logo">KR.</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <p class="greeting slide-up">Hello, I'm</p>
+                <h1 class="name slide-up" style="animation-delay: 0.1s">Kritika Raghuvanshi</h1>
+                <h2 class="tagline slide-up" style="animation-delay: 0.2s">Aspiring Software Developer building
+                    real-world solutions through code.</h2>
+                <p class="intro fade-in" style="animation-delay: 0.4s">
+                    Computer Science student passionate about problem-solving, AI tools, and real-world applications.
+                    Currently preparing for GATE and exploring cybersecurity.
+                </p>
+                <div class="hero-cta slide-up" style="animation-delay: 0.6s">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-content reveal">
+                    <div class="about-text">
+                        <p>I am a dedicated Computer Science student with a strong growth mindset. My journey in tech is
+                            driven by a profound curiosity for how things work and a desire to build solutions that make
+                            a tangible difference.</p>
+                        <p>With a foundation in software development, I am deeply interested in the intersection of
+                            Artificial Intelligence and Cybersecurity. I believe in continuous learning, which is why I
+                            am currently preparing for GATE to further deepen my technical expertise.</p>
+                        <p>Whether I'm developing a civic issue reporting system or exploring the latest AI prototypes,
+                            I approach every project as an opportunity to grow and solve complex challenges.</p>
+                    </div>
+                    <div class="about-visual">
+                        <div class="glass-card abstract-graphic">
+                            <div class="code-snippet">
+                                <span class="keyword">class</span> <span class="class-name">Developer</span> {<br>
+                                &nbsp;&nbsp;<span class="keyword">constructor</span>() {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="this">this</span>.name = <span
+                                    class="string">'Kritika'</span>;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="this">this</span>.passion = [<span
+                                    class="string">'AI'</span>, <span class="string">'Cybersecurity'</span>];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="this">this</span>.mindset = <span
+                                    class="string">'Growth'</span>;<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title reveal">Featured Projects</h2>
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal tilt">
+                        <div class="project-content">
+                            <h3>Smart Nagar App</h3>
+                            <p class="project-desc">A comprehensive civic issue reporting and management system.</p>
+                            <div class="project-details">
+                                <div class="detail-item">
+                                    <span class="label">Problem:</span>
+                                    <p>Inefficient tracking of local civic issues and lack of transparency between
+                                        citizens and authorities.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Solution:</span>
+                                    <p>A centralized platform where citizens can report issues, track status, and
+                                        authorities can efficiently manage and resolve them.</p>
+                                </div>
+                                <div class="tech-stack">
+                                    <span>Web Tech</span> <span>Database</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <span>Click for details</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal tilt" style="animation-delay: 0.1s">
+                        <div class="project-content">
+                            <h3>AI-Based Cattle Breed Recognition</h3>
+                            <p class="project-desc">An image-based AI prototype for identifying different cattle breeds.
+                            </p>
+                            <div class="project-details">
+                                <div class="detail-item">
+                                    <span class="label">Problem:</span>
+                                    <p>Difficulty in manually identifying and categorizing cattle breeds for
+                                        agricultural and dairy management.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Solution:</span>
+                                    <p>A machine learning model capable of analyzing images to accurately classify
+                                        cattle breeds.</p>
+                                </div>
+                                <div class="tech-stack">
+                                    <span>Python</span> <span>Machine Learning</span> <span>AI</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <span>Click for details</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal tilt" style="animation-delay: 0.2s">
+                        <div class="project-content">
+                            <h3>Student Management System</h3>
+                            <p class="project-desc">A robust desktop application for managing student records and
+                                academic data.</p>
+                            <div class="project-details">
+                                <div class="detail-item">
+                                    <span class="label">Problem:</span>
+                                    <p>Manual and paper-based processes for handling student admissions, grades, and
+                                        attendance.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Solution:</span>
+                                    <p>A structured Java application with a database backend to streamline student data
+                                        administration.</p>
+                                </div>
+                                <div class="tech-stack">
+                                    <span>Java</span> <span>OOP</span> <span>SQL</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <span>Click for details</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card reveal tilt">
+                        <div class="project-content">
+                            <h3>Banking Management System</h3>
+                            <p class="project-desc">A comprehensive system simulating core banking operations.</p>
+                            <div class="project-details">
+                                <div class="detail-item">
+                                    <span class="label">Problem:</span>
+                                    <p>Need for a secure, logical implementation of transactions, account creation, and
+                                        balance inquiries.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Solution:</span>
+                                    <p>Developed a C++ console application utilizing object-oriented principles for
+                                        account management.</p>
+                                </div>
+                                <div class="tech-stack">
+                                    <span>C++</span> <span>Data Structures</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <span>Click for details</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card glass-card reveal tilt" style="animation-delay: 0.1s">
+                        <div class="project-content">
+                            <h3>Spotify Clone</h3>
+                            <p class="project-desc">A responsive frontend UI replication of the Spotify web player.</p>
+                            <div class="project-details">
+                                <div class="detail-item">
+                                    <span class="label">Problem:</span>
+                                    <p>Understanding complex, modern UI layouts and responsive design principles.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Solution:</span>
+                                    <p>A pixel-perfect, responsive frontend build using pure HTML, CSS, and interactive
+                                        JavaScript elements.</p>
+                                </div>
+                                <div class="tech-stack">
+                                    <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <span>Click for details</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title reveal">Technical Arsenal</h2>
+
+                <div class="skills-orbit reveal">
+                    <div class="center-core">Skills</div>
+
+                    <div class="orbit-ring ring-1">
+                        <div class="skill-node lang" style="--angle: 0deg">C</div>
+                        <div class="skill-node lang" style="--angle: 90deg">C++</div>
+                        <div class="skill-node lang" style="--angle: 180deg">Java</div>
+                        <div class="skill-node lang" style="--angle: 270deg">Python</div>
+                    </div>
+
+                    <div class="orbit-ring ring-2">
+                        <div class="skill-node concept" style="--angle: 45deg">Data Structures</div>
+                        <div class="skill-node concept" style="--angle: 225deg">OOP</div>
+                    </div>
+
+                    <div class="orbit-ring ring-3">
+                        <div class="skill-node interest" style="--angle: 135deg">AI Tools</div>
+                        <div class="skill-node interest" style="--angle: 315deg">Cybersecurity</div>
+                    </div>
+                </div>
+
+                <!-- Mobile fallback for skills -->
+                <div class="skills-grid-mobile hidden">
+                    <div class="skill-category glass-card">
+                        <h3>Languages</h3>
+                        <div class="tags">
+                            <span>C</span><span>C++</span><span>Java</span><span>Python</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h3>Concepts</h3>
+                        <div class="tags">
+                            <span>Data Structures</span><span>OOP</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h3>Interests</h3>
+                        <div class="tags">
+                            <span>AI Tools</span><span>Cybersecurity</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="timeline-section">
+            <div class="container double-column">
+
+                <div class="column reveal">
+                    <h2 class="section-title">Experience & Achievements</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>Secretary, Maths Club</h3>
+                                <p>Led initiatives and organized events fostering mathematical thinking and
+                                    problem-solving among peers.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>Event Coordinator</h3>
+                                <p class="org">Urjotsav</p>
+                                <p>Managed event logistics, scheduling, and participant coordination for a major college
+                                    fest.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>Smart India Hackathon Finalist</h3>
+                                <p class="org">College Level</p>
+                                <p>Developed and presented an innovative technical solution to real-world problem
+                                    statements.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>Debate Competition</h3>
+                                <p class="org">2nd Position</p>
+                                <p>Demonstrated strong communication, critical thinking, and logical reasoning skills.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>Sports Achievements</h3>
+                                <p>1st Position in Kabaddi & Basketball, showcasing teamwork, strategy, and leadership.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column reveal" style="animation-delay: 0.2s">
+                    <h2 class="section-title">Education</h2>
+                    <div class="timeline">
+                        <div class="timeline-item edu">
+                            <div class="timeline-dot edu-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>B.Tech in Computer Science</h3>
+                                <p class="org">PIEMR</p>
+                                <div class="cgpa">CGPA: <span>7.38</span></div>
+                                <p>Focused on core computer science fundamentals, software engineering, and analytical
+                                    problem solving.</p>
+                            </div>
+                        </div>
+
+                        <div class="gate-card glass-card mt-4">
+                            <div class="icon-wrap"><i class="fas fa-rocket"></i></div>
+                            <h3>Currently Preparing for GATE</h3>
+                            <p>Deepening understanding of core CS subjects including Algorithms, OS, and Computer
+                                Networks.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title reveal text-center">Let's Connect</h2>
+
+                <div class="contact-wrapper reveal">
+                    <div class="contact-info glass-card">
+                        <h3>Get in Touch</h3>
+                        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of
+                            your visions.</p>
+
+                        <div class="social-links mt-4">
+                            <a href="https://github.com/Kritika-1811" target="_blank" class="social-icon"
+                                title="GitHub">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/kritika-raghuvanshi-6a644b319" target="_blank"
+                                class="social-icon" title="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass-card">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 glow-button">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kritika Raghuvanshi. Designed with an Antigravity theme.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
